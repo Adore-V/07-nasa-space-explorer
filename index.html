@@ -16,13 +16,27 @@
     <div class="filters">
       <input type="date" id="startDate" />
       <input type="date" id="endDate" />
-      <button>Get Space Images</button>
+      <button id="getImagesBtn">Get Space Images</button>
     </div>
 
     <div id="gallery" class="gallery">
       <div class="placeholder">
         <div class="placeholder-icon">🔭</div>
         <p>Select a date range and click "Get Space Images" to explore the cosmos!</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal — must live inside <body>, before the scripts -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="document">
+      <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+      <img id="modalImage" class="modal-image" alt="" />
+      <div class="modal-body">
+        <h2 id="modalTitle"></h2>
+        <p class="modal-date" id="modalDate"></p>
+        <p class="modal-explanation" id="modalExplanation"></p>
       </div>
     </div>
   </div>
